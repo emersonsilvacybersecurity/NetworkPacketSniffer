@@ -1,31 +1,70 @@
-# Network Sniffer SOC Edition 
-**Ferramenta avançada de monitoramento, análise forense e detecção de protocolos inseguros desenvolvida em Python.**
+# 📡 Python Network Packet Sniffer (SOC Edition)
 
-O **Network Sniffer SOC Edition** é uma evolução do toolkit, focado em visibilidade profunda (DPI) e segurança ativa. Além de capturar tráfego, esta versão atua como um sensor de rede, identificando transmissões de dados vulneráveis e preparando arquivos para análise forense digital.
-
----
-
-##  Funcionalidades 
-
-- **Detecção de Protocolos Inseguros:** Alertas visuais automáticos ao detectar tráfego em texto claro (HTTP, FTP, Telnet, POP3, IMAP).
-- **Resolução de DNS Reverso:** Tradução dinâmica de endereços IP para nomes de domínio, facilitando a identificação de ativos externos.
-- **Persistência Forense (.pcap):** Exportação automática de toda a sessão de captura para arquivos compatíveis com Wireshark.
-- **Análise Multicamadas:** Inspeção detalhada de cabeçalhos das camadas de Rede (IP) e Transporte (TCP/UDP/ICMP).
-- **Interface Otimizada:** Logs estruturados com timestamp e contador de pacotes para auditoria.
+Sniffer de rede desenvolvido em Python para captura e análise de pacotes em tempo real, com foco em monitoramento de segurança, análise forense e visibilidade de tráfego.
 
 ---
 
-##  Tecnologias Utilizadas
+## 🎯 Objetivo
 
-- **Python 3.x**
-- **Scapy:** Biblioteca principal para manipulação e dissecação de pacotes.
-- **Socket:** Para integração com serviços de resolução de nomes de rede.
+Monitorar o tráfego de rede em tempo real, identificando padrões suspeitos, protocolos inseguros e fornecendo contexto detalhado sobre a comunicação entre dispositivos.
 
 ---
 
-Análise de Segurança (Aviso Legal)
-Este roteiro foi desenvolvido exclusivamente para fins educacionais e auditorias de segurança autorizadas.
+## ⚙️ Funcionalidades
 
-Ética: O uso desta ferramenta contra alvos sem permissão prévia é ilegal.
+- 📡 Captura de pacotes (IP, TCP, UDP, ICMP).
+- 🚨 Detecção de protocolos inseguros (HTTP, FTP, Telnet).
+- 🌐 Resolução de DNS reverso.
+- 🔎 Análise detalhada de origem e destino.
+- 💾 Exportação de capturas para arquivos .pcap.
+- 🧠 Apoio a atividades de SOC, Blue Team e Forense.
 
-Responsabilidade: O autor não se responsabiliza por qualquer uso indevido ou danos causados a terceiros.
+---
+
+## 🧰 Tecnologias Utilizadas
+
+- Python 3.x
+- scapy
+
+---
+
+## 🚀 Como executar
+
+Siga os passos abaixo para rodar o projeto localmente:
+
+### 📥 1. Clonar o repositório
+```bash
+git clone https://github.com/emersonsilvacybersecurity/NetworkPacketSniffer.git
+```
+
+### 📂 2. Acessar a pasta do projeto
+```bash
+cd NetworkPacketSniffer
+```
+
+### ▶️ 3. Executar o script
+
+#### 💻 Windows
+```bash
+python sniffer.py
+```
+
+#### 🐧 Linux
+```bash
+python3 sniffer.py
+```
+
+---
+
+## ⚠️ Análise de segurança (Aviso Legal)
+
+Este projeto foi desenvolvido exclusivamente para fins educacionais e auditorias de segurança autorizadas.
+
+- ⚖️ Ética: Interceptar tráfego de rede sem autorização é ilegal.
+- 🚫 Responsabilidade: O autor não se responsabiliza por qualquer uso indevido ou danos causados a terceiros.
+
+---
+
+## 👨‍💻 Autor
+
+
